@@ -1,0 +1,6 @@
+DOM Basics
+- The DOM (Document Object Model) is a programming interface for web documents.
+- It represents the structure of a document as a tree of objects.
+- Each node in the tree corresponds to a part of the document (e.g., elements, attributes, text).
+- The DOM allows programming languages (like JavaScript) to interact with the document structure.
+- You can manipulate the DOM to change the document's content, structure, and style.
